@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articles</title>
+</head>
+<body>
+    <h1>All Articles Page</h1>
+    <hr>
+    <div style="background-color: lightblue; padding: 20px;color:black;">
+    <% for(let article of allArticles ) { %>
+        <h2 style="color: darkblue;"> <%= article.title %></h3>
+        <p> <%= article.body %></p>
+        <hr>
+        <br>
+    <% } %>
+    </div>
+
+</body>
+</html>
